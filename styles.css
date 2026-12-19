@@ -1198,15 +1198,14 @@ ul, ol {
   flex-direction: column;
 }
 
-.review-stars {
-  color: var(--gold-400);
+.review-card h3 {
   font-size: 1.15rem;
-  letter-spacing: 2px;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
 }
 
 .review-quote {
-  font-size: 0.94rem;
+  margin: 0;
+  font-size: 0.92rem;
   color: var(--text-body);
   flex: 1;
 }
