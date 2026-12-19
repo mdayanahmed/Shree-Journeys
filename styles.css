@@ -794,6 +794,19 @@ ul, ol {
   flex: 1;
 }
 
+.package-proof {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  background-color: var(--gold-100);
+  border: 1px solid rgba(253, 184, 19, 0.55);
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-pill);
+  margin-bottom: 0.55rem;
+}
+
 .package-title {
   font-size: 1.25rem;
   font-weight: 800;

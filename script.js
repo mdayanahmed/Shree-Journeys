@@ -4,225 +4,237 @@
   const WHATSAPP_NUMBER = '918618682239';
 
   /* ========================================================================
-     Package Data (All 7 Tour Categories from Yadgiri)
+     Package Data (Real Tours Planned & Offered by Shree Journeys)
      ======================================================================== */
   const PACKAGES = {
-    family: {
-      category: 'Family Tour Packages',
-      title: 'Hampi, Mysuru & Coorg Family Special',
-      route: 'Yadgiri (585201 / 585202) → Hampi → Mysuru → Coorg',
-      duration: '4 Days / 3 Nights',
-      price: '₹6,499/person',
-      selectValue: 'Family Tour Packages (Hampi / Mysuru / Coorg)',
+    karnatakaGhats: {
+      category: 'Family & Group Tour',
+      title: 'Karnataka Coast & Western Ghats Tour',
+      route: 'Yadgiri → Dandeli → Murudeshwara → Udupi / Malpe → Dharmasthala → Kukke Subramanya → Sakleshpur → Hassan → Yadgiri',
+      duration: '6 Days / 5 Nights',
+      price: 'Custom Quote (Group Based)',
+      selectValue: 'Karnataka Coast & Western Ghats Tour (6D/5N)',
       days: [
         {
-          title: 'Day 1: Yadgiri Departure & Hampi UNESCO Heritage',
-          detail: 'Early morning doorstep pickup from Yadgiri (585 201 / 585 202) in AC Innova or Tempo Traveller. En-route breakfast, followed by Virupaksha Temple, Vittala Stone Chariot, Lotus Mahal, and sunset at Hemakuta Hill. Overnight stay in Hampi family hotel.'
+          title: 'Day 1: Yadgiri (9:30 PM Departure) to Dandeli | River Adventure',
+          detail: 'Night departure from Yadgiri at 9:30 PM. Arrive in Dandeli in the morning, freshen up and enjoy breakfast. Optional water activities (individual payment): Kali River rafting, kayaking, zip line & roller/camp rides. Lunch in Dandeli with time to shower and rest.'
         },
         {
-          title: 'Day 2: Drive to Mysuru & Illuminated Palace Evening',
-          detail: 'After breakfast, scenic drive to Mysuru. Check-in to your 3-star family resort, visit Chamundi Hills, Mysuru Zoo, and evening illumination at Mysore Palace & Brindavan Gardens. Dinner & overnight stay.'
+          title: 'Day 2: Dandeli to Murudeshwara | Coastal Evening',
+          detail: 'Depart Dandeli after lunch and travel towards Murudeshwara. Check in and relax, take a coastal evening walk, and admire the illuminated temple complex and towering Shiva statue from outside viewpoints. Dinner & overnight stay in Murudeshwara.'
         },
         {
-          title: 'Day 3: Coorg Coffee Hills, Abbey Falls & Golden Temple',
-          detail: 'Morning excursion to Bylakuppe Golden Temple, Dubare Elephant Camp, Abbey Falls, and Raja’s Seat sunset viewpoint with candid family photography & videography session.'
+          title: 'Day 3: Murudeshwara to Udupi | Temple & Malpe Beach',
+          detail: 'Morning darshan at Murudeshwara Temple and breakfast, then proceed to Udupi. Afternoon at Malpe Beach & Sea Walk with optional water sports (jet ski, parasailing, banana boat, speed boat, kayaking — individually paid). Dinner & overnight stay in Udupi.'
         },
         {
-          title: 'Day 4: Talakaveri / Mandalpatti & Return to Yadgiri',
-          detail: 'Relaxed breakfast, coffee & spice shopping, and comfortable highway return to Yadgiri with hygienic meal stops and digital photo/reel delivery.'
+          title: 'Day 4: Udupi → Dharmasthala → Kukke Subramanya',
+          detail: 'Morning darshan at Udupi Sri Krishna Temple and breakfast. Proceed to Sri Manjunatha Temple in Dharmasthala (Anna Prasada subject to temple schedule). Evening travel to Kukke Subramanya for dinner and overnight stay.'
+        },
+        {
+          title: 'Day 5: Kukke Subramanya to Sakleshpur | Western Ghats Sightseeing',
+          detail: 'Morning darshan at Kukke Subramanya Temple and breakfast. Scenic drive through the Western Ghats to Sakleshpur, visiting Bettada Bhairaveshwara Temple and Star Fort (Manjarabad Fort). Dinner & stay in Sakleshpur (or as confirmed).'
+        },
+        {
+          title: 'Day 6: Sakleshpur to Hassan | Return to Yadgiri',
+          detail: 'Continue morning sightseeing around Sakleshpur and ghats photography stops. Travel to Hassan for food/dinner break and rest, then depart Hassan for the return journey to Yadgiri.'
         }
       ],
       inclusions: [
-        'AC Sedan / SUV / Pushback Tempo Traveller with fuel & tolls',
-        '3 Nights verified 3-star family hotel & resort accommodation',
-        'Daily breakfast, lunch & dinner (Veg & Non-Veg options)',
-        'Driver bata, state permit & parking charges',
-        'Complimentary candid family photography & highlight travel reel'
+        'AC / Non-AC Vehicle tailored to group size with driver, tolls & permits',
+        '5 Nights accommodation across Dandeli/Murudeshwara, Udupi, Kukke & Sakleshpur',
+        'Breakfast, lunch & dinner arrangement as confirmed per group plan',
+        'Temple darshan scheduling support & local ghats sightseeing stops',
+        'Optional photography & travel videography add-on'
       ],
       exclusions: [
-        'Monument entry & camera tickets (paid at actuals)',
-        'Personal shopping, laundry, or tips',
-        'Any extra adventure ride not listed in itinerary'
+        'Dandeli rafting, kayaking, zip line & Malpe Beach water sports (individual payment)',
+        'Personal shopping, special temple seva tickets & beverages'
       ],
-      cancellation: '100% free rescheduling up to 10 days before departure. 75% refund for cancellations 7+ days prior; 50% refund between 3–6 days; non-refundable within 48 hours of departure.'
+      cancellation: 'Confirm room arrangements and meals before departure. Free rescheduling up to 10 days prior; 75% refund 7+ days before departure; 50% refund 3–6 days prior.'
     },
 
-    friends: {
-      category: 'Friends Tour Packages',
-      title: 'Goa Beach & Dudhsagar Squad Escape',
-      route: 'Yadgiri → Dudhsagar / Old Goa → North & South Goa',
-      duration: '3 Days / 2 Nights',
-      price: '₹5,499/person',
-      selectValue: 'Friends Tour Packages (Goa / Dandeli)',
+    coastalKarnataka: {
+      category: 'Friends & Adventure Tour',
+      title: 'Coastal Karnataka: Dandeli, Gokarna, Honnavar & Murudeshwar',
+      route: 'Yadgiri (354 km) → Dandeli (133 km) → Gokarna (52 km) → Honnavar (26 km) → Murudeshwar (106 km) → Sirsi (414 km) → Yadgiri (~1,085 km)',
+      duration: '3 Days / 2 Nights (~1,085 km)',
+      price: 'Custom Quote (9+ Pax)',
+      selectValue: 'Coastal Karnataka: Dandeli, Gokarna & Murudeshwar (3D/2N)',
       days: [
         {
-          title: 'Day 1: Overnight Departure from Yadgiri & North Goa Arrival',
-          detail: 'Evening pickup from Yadgiri in music-equipped AC Tempo Traveller. Morning arrival in North Goa, poolside resort check-in, breakfast, and afternoon beach-hopping at Calangute, Baga & Anjuna with sunset fort views at Chapora.'
+          title: 'Day 1: Yadgiri (9:30 PM Departure) → Dandeli → Gokarna Beach Resort',
+          detail: 'Depart Yadgiri at 9:30 PM (approx. 354 km). Reach Dandeli at 6:00 AM, freshen up & breakfast. Morning water activities (individual payment) & nearby sightseeing. After lunch, depart for Gokarna (approx. 133 km), reach by 7:00 PM, check in at Beach Resort with 24/7 private beach access & dinner.'
         },
         {
-          title: 'Day 2: Water Sports, Old Goa & South Goa Sunset Cruise',
-          detail: 'Morning water-sports window (parasailing, jet ski, banana ride guidance), heritage stop at Basilica of Bom Jesus, and relaxing golden-hour hangout at Colva / Palolem with group reel shooting.'
+          title: 'Day 2: Gokarna → Honnavar Mangrove Boardwalk → Murudeshwar',
+          detail: '5:00 AM wake-up for Gokarna temple visit & breakfast, followed by 1 hour at the beach. 10:00 AM depart for Honnavar (52 km); reach by 12:00 PM for Mangrove Boardwalk, boating (individual payment) & lunch. 5:00 PM depart for Murudeshwar (26 km), check in ~6:00 PM for temple & beach views, night shopping & dinner.'
         },
         {
-          title: 'Day 3: Spice Plantation / Dudhsagar & Return to Yadgiri',
-          detail: 'Breakfast & check-out, optional Dudhsagar jeep safari or spice plantation visit, souvenir shopping in Panjim, and overnight return back to Yadgiri.'
+          title: 'Day 3: Murudeshwar Temple → Sirsi → Return to Yadgiri',
+          detail: '6:00 AM visit Murudeshwar Temple followed by breakfast. 9:00 AM depart for Yadgiri via Sirsi (Murudeshwar → Sirsi ~106 km; Sirsi → Yadgiri ~414 km) with suitable en-route sightseeing. Expected arrival at Yadgiri ~10:00 PM.'
         }
       ],
       inclusions: [
-        'AC Pushback Tempo Traveller with Bluetooth sound system & mood lights',
-        '2 Nights swimming-pool resort stay on twin/triple sharing',
-        'Breakfast & dinner included for all tour days',
-        'Toll, border tax, parking & experienced highway driver',
-        'Dedicated group photography & Instagram-ready travel reels'
+        'Round-trip transport from Yadgiri covering ~1,085 km circuit with driver & tolls',
+        '1 Night Gokarna Beach Resort (24/7 private beach access) + 1 Night Murudeshwar stay',
+        'Breakfast, lunch & dinner schedule across all 3 days',
+        'Trip coordinator support and photography & videography memories'
       ],
       exclusions: [
-        'Water sports & Dudhsagar jeep safari tickets',
-        'Personal beverages & club entry fees',
-        'Scooter rentals inside Goa (assisted on request)'
+        'Dandeli water activities and Honnavar boating (payable individually)',
+        'Personal shopping and extra snacks'
       ],
-      cancellation: 'Free date shift up to 10 days prior. 70% refund 7+ days before departure; 40% refund 3–6 days prior; no refund within 48 hours.'
+      cancellation: 'Timings are estimates subject to traffic, weather & temple queues. 75% refund 7+ days prior; 50% refund 3–6 days prior; non-refundable within 48 hours.'
     },
 
-    couple: {
-      category: 'Couple Tour Packages',
-      title: 'Coorg & Chikmagalur Romantic Misty Getaway',
-      route: 'Yadgiri → Chikmagalur Mullayanagiri → Coorg Estate',
-      duration: '3 Days / 2 Nights',
-      price: '₹8,999/person',
-      selectValue: 'Couple Tour Packages (Coorg / Chikmagalur)',
+    honeymoonGokarna: {
+      category: 'Honeymoon Package — Yadgir',
+      title: 'Gokarna Private Beach & Yana Honeymoon Package',
+      route: 'Yadgir → Gokarna Private Beach Luxury Stay → Yana Caves → Vibhuti Waterfalls → Sirsi → Yadgir (1,200 km)',
+      duration: '3 Nights / 2 Days',
+      price: '₹24,999/couple',
+      selectValue: 'Gokarna Private Beach & Yana Honeymoon (₹24,999)',
       days: [
         {
-          title: 'Day 1: Private AC Cab from Yadgiri & Chikmagalur Arrival',
-          detail: 'Chauffeur-driven AC Dzire/Etios pickup from Yadgiri. Scenic arrival into Chikmagalur coffee estates, check-in to a private boutique cottage, misty evening walk & warm bonfire dinner.'
+          title: 'Night 1: Yadgir to Gokarna (Overnight Private Vehicle)',
+          detail: 'Comfortable departure from Yadgir in a dedicated private AC vehicle for an overnight journey towards coastal Gokarna (round-trip 1,200 km).'
         },
         {
-          title: 'Day 2: Mullayanagiri Sunrise, Hebbe Falls & Coorg Drive',
-          detail: 'Watch golden sunrise above the clouds at Mullayanagiri Peak, visit Baba Budangiri, and drive to Coorg for a romantic candlelight dinner setup and estate cottage stay.'
+          title: 'Day 1: Gokarna Private Beach Luxury Stay, Photoshoot & Fire Camp',
+          detail: 'Arrive at Gokarna and check in to an exclusive couple-friendly Private Beach Luxury Stay with direct beach access. Enjoy beachside leisure, couple photography & videography, and an evening fire camp by the beach. Breakfast, Lunch, Dinner, Tea/Coffee & Snacks included.'
         },
         {
-          title: 'Day 3: Couple Photoshoot, Raja’s Seat & Return',
-          detail: 'Morning coffee-estate couple photoshoot & short film shoot, visit Abbey Falls & Madikeri Fort, and comfortable drive back to Yadgiri.'
+          title: 'Day 2: Yana Caves Temple, Vibhuti Waterfalls & Sirsi Temple',
+          detail: 'After check-out, visit iconic Yana Caves Temple for scenic darshan, followed by Vibhuti Waterfalls (entry tickets included) and Sirsi Temple darshan. Breakfast, Lunch, Dinner, Tea/Coffee & Snacks included.'
+        },
+        {
+          title: 'Night 3: Sirsi to Yadgir (Return Overnight Journey)',
+          detail: 'Evening departure from Sirsi for your comfortable overnight return journey back to Yadgir.'
         }
       ],
       inclusions: [
-        'Dedicated private AC Sedan with courteous chauffeur',
-        '2 Nights romantic boutique estate cottage / resort stay',
-        'Daily breakfast + 1 curated candlelight dinner',
-        'Complimentary 45-minute couple photography & cinematic reel',
-        'All tolls, fuel, taxes & driver allowance'
+        'Private Vehicle from Yadgir (Total 1,200 km), Tolls, Driver Batta & Parking charges',
+        'Private Beach Luxury Stay at Gokarna with Evening Fire Camp',
+        '2 Breakfasts, 2 Lunches, 2 Dinners, plus Tea / Coffee & Snacks',
+        'Vibhuti Waterfalls entry tickets & Beach enjoyments',
+        'Complimentary Couple Photography & Videography'
       ],
       exclusions: [
-        '4x4 Jeep ride charges at Mullayanagiri / Mandalpatti',
-        'Lunch & personal spa/massage sessions',
-        'Entry tickets at waterfalls or parks'
+        'Personal shopping or extra room service orders',
+        'Optional water sports if opted privately'
       ],
-      cancellation: 'Free rescheduling up to 7 days before travel. 75% refund 7+ days prior; 50% refund 3–6 days prior; within 48 hours hotel retention charges apply.'
+      cancellation: 'Free date rescheduling up to 7 days prior. 75% refund 7+ days before departure; 50% refund 3–6 days prior.'
     },
 
-    adventure: {
-      category: 'Adventure Tour Packages',
-      title: 'Dandeli White-Water Rafting & Gokarna Trek',
-      route: 'Yadgiri → Dandeli Jungle Camp → Gokarna Beaches',
-      duration: '3 Days / 2 Nights',
-      price: '₹5,999/person',
-      selectValue: 'Adventure Tour Packages (Dandeli / Gokarna)',
+    staffSakleshpur: {
+      category: 'Staff & Weekend Hill Tour',
+      title: 'Sakleshpur, Manjarabad Fort & Bisle Ghat Tour',
+      route: 'Yadgir → Hassan → Manjarabad Fort → Magajahalli Abbe Falls → Pandavara Betta → Bisle Ghat → Shettihalli Church → Yadgir',
+      duration: '2 Days / 1 Night (1,300–1,500 km)',
+      price: '₹9,445/person',
+      selectValue: 'Sakleshpur, Manjarabad Fort & Bisle Ghat (2D/1N)',
       days: [
         {
-          title: 'Day 1: Yadgiri to Dandeli Forest Camp & River Activities',
-          detail: 'Overnight travel from Yadgiri, morning check-in at Dandeli riverside camp. Enjoy kayaking, zorbing, natural jacuzzi bath, zip-lining, and evening campfire with music.'
+          title: 'Day 1: Yadgir → Hassan → Manjarabad Fort → Abbe Falls → Pandavara Betta',
+          detail: 'Overnight drive from Yadgir reaching Hassan at 6:00 AM. Sightseeing at Manjarabad Star Fort, Magajahalli Abbe Falls, and evening drive to Pandavara Betta. Breakfast, Lunch & Dinner included; overnight stay at Pandavara Betta.'
         },
         {
-          title: 'Day 2: Kali River Rafting & Gokarna Coastal Trail',
-          detail: 'Morning Grade 2–3 white-water rafting on the Kali River, followed by transfer to Gokarna. Guided cliff trek covering Paradise, Half Moon & Om Beach at sunset.'
-        },
-        {
-          title: 'Day 3: Vibhooti Falls, Mirjan Fort & Return to Yadgiri',
-          detail: 'Visit Mahabaleshwar Temple, hike to Vibhooti Waterfalls, explore Mirjan Fort, and head back comfortably to Yadgiri with full action video footage.'
+          title: 'Day 2: Pandavara Betta → Bisle Ghat View Point → Shettihalli Church → Yadgir',
+          detail: 'Morning scenic drive and sightseeing at Bisle Ghat View Point, followed by historic Shettihalli Floating Church before starting the return journey to Yadgir. Breakfast, Lunch & Dinner included.'
         }
       ],
       inclusions: [
-        'AC Tempo Traveller / Bus transport from Yadgiri',
-        '1 Night Dandeli jungle tent + 1 Night Gokarna beach camp/stay',
-        'All camp meals (Breakfast, Lunch & Dinner) + campfire',
-        'Kayaking, zorbing & guided Gokarna beach trek',
-        'Action camera photography & adventure highlight video'
+        'All-Inclusive Package (Reference: ₹85,000 total / ₹9,445 per head for 9 staff members)',
+        'Vehicle, Driver Batta, Toll Charges & Parking Charges',
+        'Entry Tickets & Water Bottles',
+        '1 Night Accommodation at Pandavara Betta',
+        '2 Breakfasts, 2 Lunches, 2 Dinners + Photography & Videography'
       ],
       exclusions: [
-        'Long-stretch white-water rafting fee (varies by dam water release)',
-        'Scuba diving at Netrani Island (available as add-on)',
-        'Personal gear or waterproof pouches'
+        'Personal purchases or off-itinerary detours'
       ],
-      cancellation: '75% refund up to 7 days before departure; 50% refund 3–6 days before; non-refundable within 48 hours due to forest camp bookings.'
+      cancellation: '75% refund up to 7 days prior; 50% refund 3–6 days before departure; non-refundable within 48 hours.'
     },
 
-    school: {
-      category: 'School & College Tour Packages',
-      title: 'Karnataka Heritage & Educational Study Tour',
-      route: 'Yadgiri → Badami • Pattadakal • Aihole • Hampi / Mysuru',
-      duration: '3 Days / 2 Nights',
-      price: '₹2,999/person',
-      selectValue: 'School & College Tour Packages',
+    collegeCoastal: {
+      category: 'School & College Educational Tour',
+      title: 'Mysore, Coastal Karnataka & Yana Educational Tour',
+      route: 'Yadgir → Mysore → Kukke → Dharmasthala → Udupi / Malpe → Murudeshwara → Honnavar → Gokarna → Vibhuti Falls → Yana Caves → Sirsi → Yadgir',
+      duration: '4 Days / 4 Nights (1,400–1,800 km)',
+      price: '₹6,000/person',
+      selectValue: 'School & College Educational Tour (Mysore & Coast)',
       days: [
         {
-          title: 'Day 1: Yadgiri Campus Pickup & Badami Cave Temples',
-          detail: 'Punctual morning departure from school/college campus in Yadgiri via GPS-tracked luxury AC/Non-AC coach. Guided historical walk at Badami Cave Temples, Agastya Lake, Aihole & Pattadakal UNESCO monuments.'
+          title: 'Departure (9:00 PM): Yadgir to Mysore Overnight Bus',
+          detail: '9:00 PM departure from college/school campus in Yadgir via dedicated luxury bus for an overnight journey to Mysore (planned for 48 members: students & staff).'
         },
         {
-          title: 'Day 2: Hampi Heritage Circuit & Science/Dam Visit',
-          detail: 'Full-day educational exploration of Hampi monuments, Archaeological Museum, and Tungabhadra Dam gardens. Evening supervised DJ & cultural night at the hotel.'
+          title: 'Day 1: Mysore Sightseeing → Kukke Subramanya (Overnight Stay 1)',
+          detail: 'Full Mysore sightseeing covering Chamundi Betta, Mysore Zoo & Mysore Palace (entry tickets included). Proceed to Kukke for temple visit and local sightseeing. Overnight stay at Kukke.'
         },
         {
-          title: 'Day 3: Interactive Quiz, Group Film & Return to Yadgiri',
-          detail: 'Morning heritage visit, group photo & farewell reel shoot, lunch stop, and safe drop-off at campus in Yadgiri by evening.'
+          title: 'Day 2: Kukke → Dharmasthala → Udupi & Malpe Beach (Overnight Stay 2)',
+          detail: 'Visit Dharmasthala Temple and local sights, then proceed to Udupi for Sri Krishna Temple visit, local sightseeing, Malpe Beach & beach activities. Overnight stay in Udupi.'
+        },
+        {
+          title: 'Day 3: Udupi → Murudeshwara → Honnavar → Gokarna (Overnight Stay 3)',
+          detail: 'Murudeshwara temple & beach visit, followed by Honnavar Mangrove Boardwalk Bridge, Eco-friendly Beach & Boating. Evening proceed to Gokarna for temple visit and overnight stay.'
+        },
+        {
+          title: 'Day 4: Gokarna → Vibhuti Waterfalls → Yana Caves → Sirsi → Yadgir',
+          detail: 'Morning visit to Vibhuti Waterfalls (entry included) and Yana Caves, then drive via Sirsi for the return journey to Yadgir.'
         }
       ],
       inclusions: [
-        '35 / 50-Seater GPS-enabled Luxury Coach with First-Aid Kit',
-        'Dedicated Shree Journeys Tour Captain & student safety marshal',
-        'Separate safe dorms/rooms for boys, girls & faculty',
-        'Hygienic student-friendly Breakfast, Lunch, Evening Snacks & Dinner',
-        '1 Complimentary faculty per 15 students + official tour video & group album'
+        'Dedicated Tour Bus (1,400–1,800 km), Driver Batta, Toll & Parking charges',
+        '3 Overnight Stays (Kukke, Udupi & Gokarna)',
+        '4 Breakfasts, 4 Lunches & 4 Dinners',
+        'Mysore Palace & Zoo, Honnavar Boardwalk & Vibhuti Waterfalls entry tickets',
+        'Official Tour Photography & Videography'
       ],
       exclusions: [
-        'Personal pocket expenses',
-        'Special museum / planetarium tickets unless opted in quote'
+        'Personal student pocket expenses & optional water rides'
       ],
-      cancellation: 'Flexible institutional rescheduling allowed up to 14 days prior. Headcount adjustments accepted up to 5 days before departure.'
+      cancellation: 'Flexible educational institution rescheduling up to 14 days prior; student headcount updates accepted up to 5 days prior.'
     },
 
-    temple: {
-      category: 'Temple Tour Packages',
-      title: 'Tirupati, Mantralayam & Srisailam Sacred Yatra',
-      route: 'Yadgiri → Mantralayam → Tirupati Balaji → Srisailam',
-      duration: '3 Days / 2 Nights',
-      price: '₹4,499/person',
-      selectValue: 'Temple Tour Packages (Tirupati / Mantralayam / Srisailam)',
+    devotionalUjjain: {
+      category: 'Devotional Tour Plan',
+      title: 'Ujjain, Shirdi, Nashik & Shani Shignapur Devotional Tour',
+      route: 'Kalaburagi / Yadgiri → Solapur → Tulajapur → Shani Shignapur (Stay) → Shirdi → Nashik → Trimbakeshwar → Ujjain (Stay) → Akola (Stay) → Return',
+      duration: '4 Days / 4 Nights (2,200–2,600 km)',
+      price: '₹11,999/person',
+      selectValue: 'Ujjain, Shirdi, Nashik & Shani Shignapur Devotional Tour',
       days: [
         {
-          title: 'Day 1: Yadgiri Departure & Sri Raghavendra Swamy Mutt',
-          detail: 'Morning AC vehicle pickup from Yadgiri 585 201 / 585 202. Peaceful darshan at Mantralayam Sri Raghavendra Swamy Mutt and Panchamukhi Anjaneya Temple, followed by overnight travel/stay toward Tirupati.'
+          title: 'Day 1: Origin → Solapur → Tulajapur → Shani Shignapur (Overnight Stay 1)',
+          detail: 'Round-trip departure by 48-Seater Bus covering Solapur & Tulajapur Tulja Bhavani darshan en route, arriving at Shani Shignapur for darshan and Overnight Stay 1.'
         },
         {
-          title: 'Day 2: Tirumala Sri Venkateswara Darshan & Padmavathi Temple',
-          detail: 'Fresh-up at clean Tirupati lodge, assisted darshan scheduling at Tirumala Balaji Temple, Tiruchanur Padmavathi Ammavari Temple, and pure satvik vegetarian meals.'
+          title: 'Day 2: Shani Shignapur → Shirdi → Nashik → Trimbakeshwar → Ujjain',
+          detail: 'Morning darshan at Shirdi Sai Baba Temple, followed by Nashik and Trimbakeshwar Jyotirlinga darshan, then onward overnight drive towards Ujjain.'
         },
         {
-          title: 'Day 3: Srisailam Mallikarjuna Jyotirlinga & Return to Yadgiri',
-          detail: 'Morning drive via Srisailam route (or Kanipakam/Srikalahasti option), Mallikarjuna Swamy & Bhramaramba Devi darshan, and comfortable evening return to Yadgiri.'
+          title: 'Day 3: Ujjain Mahakaleshwar Darshan (Overnight Stay 2)',
+          detail: 'Sacred darshan & temple sightseeing in Ujjain with fresh hot meals prepared by our dedicated tour cooks, and Overnight Stay 2 in Ujjain.'
+        },
+        {
+          title: 'Day 4: Ujjain → Akola (Overnight Stay 3) → Return Arrival',
+          detail: 'Return journey via Akola (Overnight Stay 3) and arrival back home. (Total 8 destinations across 2,200–2,600 km; reference package ₹5,27,956 for 44 members).'
         }
       ],
       inclusions: [
-        'Elder-friendly AC Sedan / Innova / Tempo Traveller',
-        'Clean family rooms near temple premises for fresh-up & night stay',
-        '100% Pure Vegetarian satvik meals & bottled drinking water',
-        'Darshan slot booking guidance & local coordinator help',
-        'Family group portraits outside temple complexes'
+        '48-Seater Bus, All Tolls, Maharashtra Bus Permit & Parking Charges',
+        '3 Overnight Stays (Shani Shignapur, Ujjain & Akola)',
+        '4 Breakfasts, 4 Lunches, 4 Dinners & Tea / Coffee',
+        'Dedicated Staff: 2 Drivers, 2 Cooks, 1 Guide / Caretaker & 1 Photographer & Videographer',
+        'Emergency Medicine Kit on board'
       ],
       exclusions: [
-        'TTD Special Entry ₹300 Darshan ticket (booked at actuals with ID proof)',
-        'Pooja sevas, laddoo prasadam extras & personal offerings'
+        'Special VIP temple darshan passes or personal pooja offerings'
       ],
-      cancellation: 'TTD darshan tickets are non-refundable per temple board rules; vehicle & hotel portion refundable 75% up to 7 days prior.'
+      cancellation: '75% refund 10+ days prior (excluding permit charges); 50% refund 4–9 days prior.'
     },
 
     picnic: {
@@ -231,7 +243,7 @@
       route: 'Yadgiri → Chhaya Bhagavati → Narayanpur Dam / Bidar',
       duration: '1 Day (Same-Day Return)',
       price: '₹999/person',
-      selectValue: '1-Day Picnic Packages',
+      selectValue: '1-Day Picnic Packages (Yadgiri / Narayanpur)',
       days: [
         {
           title: 'Morning (6:30 AM – 12:30 PM): Pickup, Breakfast & Scenic Sightseeing',
@@ -318,7 +330,7 @@
   const step1Error = document.getElementById('step1Error');
   const step2Error = document.getElementById('step2Error');
 
-  let activePackageKey = 'family';
+  let activePackageKey = 'karnatakaGhats';
 
   /* ========================================================================
      Utilities
@@ -350,7 +362,8 @@
     });
 
     packageCards.forEach((card) => {
-      const match = category === 'all' || card.dataset.category === category;
+      const cats = (card.dataset.category || '').split(/\s+/);
+      const match = category === 'all' || cats.includes(category);
       card.classList.toggle('is-hidden', !match);
     });
   }
